@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build outputs (ignore standard build dirs if any)
+build/
+dist/
+
+# Ignore manifest files and temp specifications
+*.manifest
+
+# Explicitly ensure the PyInstaller spec and the compiled executable are tracked
+!Web_Scraper.spec
+!Web_Scraper.exe
+
+# virtualenv
+.venv
+venv/
+ENV/
+env/
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.sw?
+.DS_Store
