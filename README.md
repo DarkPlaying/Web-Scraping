@@ -49,6 +49,15 @@ We have bundled the ready-to-run application into a single portable binary:
 1. Download **`Web_Scraper.exe`** from the repository.
 2. Double-click to run! No Python or environment setups required.
 
+> [!IMPORTANT]
+> **Windows Defender SmartScreen Notice (False Positive):**
+> Because this is a custom-compiled Python utility (`.exe` generated via PyInstaller) that is not signed with a commercial digital certificate, Windows Defender SmartScreen may display an *"Unrecognized App"* warning when you first launch it.
+>
+> **To bypass this and run the app safely:**
+> 1. Click on the **"More info"** hyperlink in the blue popup window.
+> 2. Click the **"Run anyway"** button that appears at the bottom.
+> *(Rest assured, this utility is 100% open-source, self-contained, and contains absolutely no tracking or malware!)*
+
 ---
 
 ### 🛠️ Developer Setup & Running from Source
